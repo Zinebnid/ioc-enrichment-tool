@@ -1,0 +1,20 @@
+
+[*] Querying threat intel for: 185.220.101.34
+
+==================================================
+  IOC THREAT REPORT
+==================================================
+  Target : 185.220.101.34
+  Type   : IP Address
+--------------------------------------------------
+  [VirusTotal]
+  Error: VT status code: 401
+--------------------------------------------------
+  [AbuseIPDB]
+  Abuse Score   : 100%
+  Total Reports : 122
+  Country       : DE
+  ISP           : Network for Tor-Exit traffic.
+  Last Reported : 2026-04-17T22:16:15+00:00
+==================================================
+
